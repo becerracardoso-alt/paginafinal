@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCHYMINIGAGUA | Galería y Portafolio</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* Estilos específicos para la galería */
+        .gallery-header {
+            text-align: center;
+            padding: 60px 20px 20px;
+        }
+
+        .gallery-header h1 {
+            font-size: 3em;
+            color: var(--highlight);
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .gallery-header p {
+            color: #888;
+            font-size: 1.2em;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px 0;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid var(--border-color);
+            aspect-ratio: 4 / 3;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            color: var(--highlight);
+            margin: 0 0 5px 0;
+            font-size: 1.4em;
+            transform: translateY(20px);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-overlay p {
+            color: #ccc;
+            margin: 0;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transform: translateY(20px);
+            transition: transform 0.3s ease 0.1s;
+        }
+
+        .gallery-item:hover .gallery-overlay h3,
+        .gallery-item:hover .gallery-overlay p {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado y Navegación -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html#hero-slider">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <section class="gallery-header">
+            <h1>Nuestro Portafolio</h1>
+            <p>Una selección visual de nuestros mejores proyectos, ensayos y producciones.</p>
+        </section>
+
+        <section class="section-container" style="padding-top: 0;">
+            <div class="gallery-grid">
+
+                <!-- Proyecto 1 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Cortometraje El Intercambio Equivocado">
+                    <div class="gallery-overlay">
+                        <h3>El intercambio equivocado</h3>
+                        <p>Cortometraje - Ficción</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Ensayo Fotográfico Streetwear">
+                    <div class="gallery-overlay">
+                        <h3>Evolución Streetwear</h3>
+                        <p>Ensayo Fotográfico Documental</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Corrección de color">
+                    <div class="gallery-overlay">
+                        <h3>Estudio de Color 4:4:4</h3>
+                        <p>Postproducción y Etalonaje</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Diseño de Indumentaria">
+                    <div class="gallery-overlay">
+                        <h3>Chaqueta Desmontable</h3>
+                        <p>Diseño de Indumentaria Urbana</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 5 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Showreel TCHYMINIGAGUA">
+                    <div class="gallery-overlay">
+                        <h3>Showreel 2026</h3>
+                        <p>Video Promocional</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 6 -->
+                <div class="gallery-item">
+                    <img src="referfdf.jpg" alt="Retrato Editorial">
+                    <div class="gallery-overlay">
+                        <h3>Retrato Editorial</h3>
+                        <p>Fotografía de Estudio</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="section-container" style="padding: 20px;">
+            <p><small>&copy; 2026 TCHYMINIGAGUA. Todos los derechos reservados.</small></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
